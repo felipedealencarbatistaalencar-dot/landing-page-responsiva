@@ -1,0 +1,79 @@
+body{
+    font-family: "Noto Sans JP", sans-serif;
+    background-color: olive;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.avatar img{
+    width: 100px;
+}
+
+.container{
+    width: 334px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 40px 0;
+}
+
+header h1{
+    font-size: 30px;
+    font-weight: 600px;
+}
+
+header .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.links a{
+    font-weight: 600px;
+    text-decoration: none;
+    color: #000;
+    text-align: center;
+    border: 2px solid #000;
+    border-radius: 40px;
+    padding: 10px;
+    background-color: olive;
+    -webkit-box-shadow: 8px 8px 0px 1px #000000; 
+    box-shadow: 6px 6px 0px 1px #000000;
+}
+
+.links a{
+    background-repeat: no-repeat;
+    background-position: center left 15px;
+    transition: transform .15 ease, box-shadow .15s ease;
+}
+
+.links a:hover{
+    transform: translate(-2px, -2px);
+    box-shadow: 10px 10px 0 0 #000;
+}
+
+.links a.website{
+    background-image: url(../assets/32px-Yin_yang.svg.png);
+}
+
+footer{
+    text-align: center;
+    padding: 40px 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+
+}
